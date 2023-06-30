@@ -1,3 +1,5 @@
+## AirBnb Store Shape:
+
 ```js
 store = {
   session: {},
